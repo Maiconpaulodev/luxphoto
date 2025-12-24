@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <title>LuxPhoto</title>
+</head>
+
+<body>
+
+  <header>
+    <nav class="nav-topo">
+      <div class="head-topo">
+        <i class="fa-solid fa-camera"></i>
+        <span>LuxPhoto</span>
+      </div>
+      <div class="nav-links">
+        <a href="#home">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <button id="mobile_btn"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+  </header>
+
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Capturando momentos de luxo e elegância</h1>
+      <p>Fotografia profissional para casamentos, eventos e ensaios exclusivos.</p>
+      <a href="#portfolio" class="btn-primary">Ver Portfólio</a>
+    </section>
+
+
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>Sou Maria Luisa fotógrafa especializada em eventos de alto padrão, apaixonada por capturar cada detalhe com
+        perfeição
+        e estilo.</p>
+    </section>
+
+
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="./images/casal.jpg" alt="Ensaio Luxo 1">
+          <h3>Tiago e Yasmin</h3>
+        </article>
+        <article class="card">
+          <img src="./images/crianca.jpg" alt="Ensaio Luxo 2">
+          <h3>Enzo</h3>
+        </article>
+        <article class="card">
+          <img src="./images/gestante.jpg" alt="Evento Luxo 1">
+          <h3>Yulla</h3>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="depoimentos">
+      <h2>Depoimentos</h2>
+      <article class="depoimento">
+        <p>"O trabalho do LuxPhoto foi incrível! Capturou cada detalhe com perfeição e deixou nosso ensaio
+          inesquecível."</p>
+        <span>Ellen</span>
+      </article>
+      <article class="depoimento">
+        <p>"As fotos ficaram maravilhosas, superando todas as expectativas. Recomendo de olhos fechados!"</p>
+        <span>Rodrigo</span>
+      </article>
+    </section>
+
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Entre em contato para agendar seu ensaio ou evento de luxo.</p>
+      <form>
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="E-mail" required>
+        <textarea placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <div class="contato-info">
+        <p>📧 email@luxphoto.com</p>
+        <p>📞 +55 11 99999-9999</p>
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <p>© 2025 LuxPhoto – Desenvolvido por Maicon, desenvolvedor de software</p>
+    <div class="social">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-pinterest"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    const mobileBtn = document.getElementById('mobile_btn');
+    const navLinks = document.querySelector('.nav-links');
+
+    mobileBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+
+</html>
